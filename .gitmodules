@@ -1,0 +1,15 @@
+[submodule "retail_app_backend"]
+	path = retail_app_backend
+	url = https://github.com/saifullah3396/retail_app_backend
+[submodule "retail_deepstream_server"]
+	path = retail_deepstream_server
+	url = https://github.com/saifullah3396/retail_deepstream_server
+[submodule "retail_analytics_backend"]
+	path = retail_analytics_backend
+	url = https://github.com/saifullah3396/retail_analytics_backend
+[submodule "retailytics_gst_plugins"]
+	path = retailytics_gst_plugins
+	url = https://github.com/saifullah3396/retailytics_gst_plugins
+[submodule "retail_app_frontend_material_ui"]
+	path = retail_app_frontend_material_ui
+	url = https://github.com/saifullah3396/retail_app_frontend_material_ui
